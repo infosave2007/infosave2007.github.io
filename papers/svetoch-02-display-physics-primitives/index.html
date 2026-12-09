@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardware Neural-Network Primitives from Commodity Display Physics — Oleg Yuryevich Kirichenko</title>
+  <link rel="canonical" href="https://infosave2007.github.io/papers/svetoch-02-display-physics-primitives/">
+  <link rel="stylesheet" href="../../assets/style.css">
+
+  <!-- Google Scholar (Highwire Press) Meta Tags -->
+  <meta name="citation_title" content="Hardware Neural-Network Primitives from Commodity Display Physics">
+  <meta name="citation_author" content="Kirichenko, Oleg Yuryevich">
+  <meta name="citation_publication_date" content="2026/06/17">
+  <meta name="citation_online_date" content="2026/06/17">
+  <meta name="citation_doi" content="10.5281/zenodo.20730065">
+  <meta name="citation_pdf_url" content="https://infosave2007.github.io/papers/svetoch-02-display-physics-primitives/paper.pdf">
+  <meta name="citation_abstract_html_url" content="https://infosave2007.github.io/papers/svetoch-02-display-physics-primitives/">
+  <meta name="citation_technical_report_institution" content="Independent Researcher (Zenodo Preprint Archive)">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="hardware activation function">
+  <meta name="citation_keywords" content="OLED gamma curve">
+  <meta name="citation_keywords" content="in-sensor computing">
+  <meta name="citation_keywords" content="recurrent memory">
+  <meta name="citation_keywords" content="LSTM">
+  <meta name="citation_keywords" content="Bayer filter">
+  <meta name="citation_keywords" content="attention">
+  <meta name="citation_keywords" content="chromatic aberration">
+  <meta name="citation_keywords" content="positional encoding">
+  <meta name="citation_keywords" content="optical neural networks">
+  <meta name="citation_keywords" content="edge AI">
+
+  <!-- Dublin Core Meta Tags -->
+  <meta name="DC.title" content="Hardware Neural-Network Primitives from Commodity Display Physics">
+  <meta name="DC.creator" content="Kirichenko, Oleg Yuryevich">
+  <meta name="DC.date" content="2026-06-17">
+  <meta name="DC.identifier" content="doi:10.5281/zenodo.20730065">
+  <meta name="DC.language" content="en">
+  <meta name="description" content="A neural network is not only matrix multiplications. Paper I of this series demonstrated that the heavy linear algebra can be offloaded to an OLED–mirror–camera optical channel. Here we show that the same commodity display and sensor hardware also supplies, fo">
+</head>
+<body>
+  <main class="container">
+    <nav class="breadcrumb">
+      <a href="../../">&larr; All Publications &amp; Software (Oleg Yuryevich Kirichenko)</a>
+    </nav>
+
+    <header class="hero">
+      <div class="card-meta" style="margin-bottom:0.55rem;">
+        <span class="tag">Svetoch Paper II</span>
+        <span>Published: 2026-06-17</span>
+        <span>DOI: <a href="https://doi.org/10.5281/zenodo.20730065">10.5281/zenodo.20730065</a></span>
+      </div>
+      <h1>Hardware Neural-Network Primitives from Commodity Display Physics</h1>
+      <p class="subtitle">
+        <strong>Oleg Yuryevich Kirichenko</strong> &middot;
+        Independent Researcher &middot;
+        ORCID: <a href="https://orcid.org/0009-0001-1036-3265">0009-0001-1036-3265</a>
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="paper.pdf">Download Full-Text PDF</a>
+        <a class="btn btn-secondary" href="https://doi.org/10.5281/zenodo.20730065">Zenodo Record (DOI)</a>
+        <a class="btn btn-secondary" href="https://github.com/infosave2007/svetoch">Source Code &amp; Verification</a>
+      </div>
+    </header>
+
+    <section class="abstract-box">
+      <h2>Abstract</h2>
+      <p>A neural network is not only matrix multiplications. Paper I of this series demonstrated that the heavy linear algebra can be offloaded to an OLED–mirror–camera optical channel. Here we show that the same commodity display and sensor hardware also supplies, for free, several of the non-linear and stateful operators a neural network needs. We identify and characterise four hardware primitives on a Xiaomi 12 Lite: (1) the OLED’s monotonic electro-optical γ-characteristic acts as a hardware activation function (SiLU/Swish/ReLU-like); (2) finite OLED pixel response time stores a fading trace of the previous frame, isomorphic to an LSTM forget gate; (3) displaying Key and Value patterns in different colour channels lets the camera’s Bayer mosaic separate two attention heads in a single exposure; (4) lens chromatic aberration focuses RGB channels differently, providing a positional encoding with no CPU arithmetic. The first two primitives are robust and measured; the last two are plausible engineering conveniences reported with their caveats. Together they sketch a hybrid optical LLM coprocessor in which the CPU runs only control logic. This is Paper II of the Svetoch series (defensive publication).</p>
+      <div style="margin-top:0.85rem; display:flex; flex-wrap:wrap; gap:0.4rem;"><span class="tag">hardware activation function</span> <span class="tag">OLED gamma curve</span> <span class="tag">in-sensor computing</span> <span class="tag">recurrent memory</span> <span class="tag">LSTM</span> <span class="tag">Bayer filter</span> <span class="tag">attention</span> <span class="tag">chromatic aberration</span></div>
+    </section>
+
+    <section>
+      <h2>How to Cite (BibTeX)</h2>
+      <pre class="bibtex">@misc{Kirichenko2026_svetoch_02_display_physics_primitives,
+  author       = {Kirichenko, Oleg Yuryevich},
+  title        = {{Hardware Neural-Network Primitives from Commodity Display Physics}},
+  publisher    = {Zenodo},
+  year         = {2026},
+  doi          = {10.5281/zenodo.20730065},
+  url          = {https://infosave2007.github.io/papers/svetoch-02-display-physics-primitives/}
+}</pre>
+    </section>
+
+    <footer>
+      <a href="../../">Back to Publications Index</a> &middot;
+      <a href="../../kirichenko_publications.bib">Download Full Bibliography (.bib)</a> &middot;
+      <a href="https://scholar.google.com/citations?user=acYKEqsAAAAJ">Google Scholar Profile</a>
+    </footer>
+  </main>
+</body>
+</html>
